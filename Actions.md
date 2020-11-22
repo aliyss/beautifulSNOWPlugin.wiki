@@ -1,4 +1,4 @@
-# Adding Actions
+# Actions
 
 ## Defining Actions
 To define an Action add an Action by inserting a row in the extension Options.
