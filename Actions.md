@@ -6,7 +6,7 @@ To define an Action add an Action by inserting a row in the extension Options.
 ***
 
 ## Defining Application
-To define an Application for you Action add a row to Runners.
+To define an Application for your Action add a row to Runners.
 
 ### Runners
 You can get the Field ID by clicking the extension when you are on a record page.
