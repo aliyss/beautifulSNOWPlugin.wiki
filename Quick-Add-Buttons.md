@@ -1,5 +1,3 @@
-# Quick Add Buttons
-
 ## Defining Quick Add Buttons
 To define a Quick Add Button add a Quick Add Button by inserting a row on the Extension Options Page.
 
