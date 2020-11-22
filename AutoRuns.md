@@ -1,5 +1,3 @@
-# AutoRuns
-
 AutoRuns are Actions that are executed on page load.
 
 ## Defining AutoRuns
